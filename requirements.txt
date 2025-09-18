@@ -1,0 +1,6 @@
+aiogram
+gspread
+google-auth
+pandas
+requests
+openpyxl
